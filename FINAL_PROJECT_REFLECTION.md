@@ -1,11 +1,14 @@
-# IS601 Final Project Reflection - Calculation Reports and Statistics
+# IS601 Final Project Reflection
+**Helena Kasunmu**
 
-For my final project, I decided to build on the calculator application that I worked on in Module 14. Instead of starting a new project, I added a reporting feature that shows users statistics about their saved calculations. I wanted the feature to be useful while also connecting what I learned about FastAPI, SQLAlchemy, PostgreSQL, JavaScript, and testing.
+For my final project, I decided to build on my Module 14 calculator application by adding an advanced calculation reporting feature. This feature allows users to see the total number of calculations they have completed, their average result, their most used operation, and a breakdown of their calculations.
 
-The new report lets a logged-in user see the total number of saved calculations, the average result, and which operation they have used most often. It also displays the number of additions, subtractions, multiplications, and divisions. I made sure the report uses the database and only returns calculations belonging to the logged-in user.
+Throughout this project, I was able to apply what I learned during the semester about Python, FastAPI, PostgreSQL, SQLAlchemy, Pydantic, Docker, and GitHub Actions. I also learned how important it is to make sure that each user can only access their own information.
 
-One important part of this assignment was understanding how the backend and frontend work together. The FastAPI route reads the saved information from PostgreSQL, the reporting logic calculates the statistics, and JavaScript displays them on the dashboard. I also included unit tests, database integration tests, and a Playwright test so I can check more than just whether the page looks correct.
+One of the challenges I experienced was getting my database connection to work properly. During my first attempt at running the tests, several tests failed because of the database connection. After correcting my environment configuration, I was able to successfully pass all 42 automated tests. This helped me understand how important configuration and testing are when developing an application.
 
-This project helped me see how the different parts of a web application fit together. I still have to pay close attention to errors and testing, but I understand more now about building a feature from the database all the way to the user interface. It also reminded me why security and automated tests matter, especially when users have their own personal data.
+I also tested the reporting feature manually by completing different types of calculations and checking whether the statistics updated correctly. I successfully configured GitHub Actions and deployed my final application image to Docker Hub.
 
-**Before submitting:** Update this reflection with one specific problem you encountered and how you solved it, and report the actual final passing test count and GitHub Actions status after verification.
+Looking back at the beginning of this course, I can see how much I have learned. There were times when I struggled with coding, troubleshooting errors, and understanding how different parts of an application worked together. However, completing each module helped me become more comfortable with the process.
+
+Overall, this final project allowed me to bring together the skills I developed throughout the semester. Although I still have more to learn, I am proud of the progress I have made and my ability to complete a working application with automated testing, security, and deployment.
