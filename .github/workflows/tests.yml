@@ -1,5 +1,4 @@
-
-name: Module 14 CI/CD
+name: Final Project CI/CD
 
 on:
   push:
@@ -58,8 +57,8 @@ jobs:
         env:
           DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
         run: |
-          docker tag is601-module14-app:latest "$DOCKERHUB_USERNAME/is601-module14:latest"
-          docker push "$DOCKERHUB_USERNAME/is601-module14:latest"
+          docker tag is601-module14-app:latest "$DOCKERHUB_USERNAME/is601-final-project:latest"
+          docker push "$DOCKERHUB_USERNAME/is601-final-project:latest"
 
       - name: Display logs on failure
         if: failure()
